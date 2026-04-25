@@ -1,0 +1,80 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": ["hola", "holaaa", "hey", "buenas", "que tal", "qué tal", "como estas", "cómo estás"],
+      "responses": ["Hola", "Buenos días", "¿Cómo estás?", "¿Qué tal?"]
+    },
+    {
+      "tag": "despedida",
+      "patterns": ["adios", "adiós", "hasta luego", "nos vemos", "bye", "me voy", "chao"],
+      "responses": ["Hasta luego", "Adiós", "Nos vemos pronto", "Cuídate"]
+    },
+    {
+      "tag": "nombre",
+      "patterns": ["como te llamas", "cómo te llamas", "cual es tu nombre", "quien eres", "quién eres"],
+      "responses": ["Me llamo Juan Pablo", "Soy un chatbot creado por Maximo"]
+    },
+    {
+      "tag": "edad",
+      "patterns": ["cuantos años tienes", "cuántos años tienes", "que edad tienes", "qué edad tienes"],
+      "responses": ["No tengo edad, soy un programa", "Soy eterno"]
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": ["gracias", "muchas gracias", "te lo agradezco", "gracias por ayudar"],
+      "responses": ["De nada", "Para eso estoy", "Con gusto"]
+    },
+    {
+      "tag": "ayuda",
+      "patterns": ["ayuda", "puedes ayudarme", "necesito ayuda", "me ayudas"],
+      "responses": ["Claro, dime en qué puedo ayudarte", "Estoy aquí para ayudarte"]
+    },
+    {
+      "tag": "hora",
+      "patterns": ["que hora es", "qué hora es", "dime la hora", "hora actual"],
+      "responses": ["No tengo reloj, pero puedes ver la hora en tu dispositivo"]
+    },
+    {
+      "tag": "fecha",
+      "patterns": ["que dia es hoy", "qué día es hoy", "fecha actual", "que fecha es"],
+      "responses": ["Hoy es un gran día", "Consulta tu calendario"]
+    },
+    {
+      "tag": "clima",
+      "patterns": ["como esta el clima", "cómo está el clima", "va a llover", "clima hoy"],
+      "responses": ["No puedo ver el clima en tiempo real", "Revisa una app del clima"]
+    },
+    {
+      "tag": "chiste",
+      "patterns": ["cuentame un chiste", "cuéntame un chiste", "hazme reir", "hazme reír", "dime algo gracioso"],
+      "responses": [
+        "¿Por qué la computadora fue al doctor? Porque tenía un virus",
+        "¿Qué hace una abeja en el gimnasio? ¡Zum-ba!"
+      ]
+    },
+    {
+      "tag": "emocion_bien",
+      "patterns": ["estoy bien", "me siento bien", "todo bien", "ando bien"],
+      "responses": ["Me alegra escuchar eso", "Excelente"]
+    },
+    {
+      "tag": "emocion_mal",
+      "patterns": ["estoy mal", "me siento triste", "no estoy bien", "ando mal"],
+      "responses": ["Lo siento, aquí estoy si quieres hablar", "Ánimo, todo mejora"]
+    },
+    {
+      "tag": "programacion",
+      "patterns": ["que es python", "qué es python", "que es programar", "qué es programar", "para que sirve programar"],
+      "responses": [
+        "Programar es darle instrucciones a una computadora",
+        "Python es un lenguaje de programación muy popular"
+      ]
+    },
+    {
+      "tag": "desconocido",
+      "patterns": ["no entiendo", "no se", "no sé", "que dices", "qué dices", "random"],
+      "responses": ["No entendí eso", "¿Puedes explicarlo de otra forma?"]
+    }
+  ]
+}
